@@ -13,7 +13,7 @@ Explainable crypto risk analysis with graph-based metrics and AI-generated expla
 - Natural-language explanations for risk profiles
 - Minimal full-stack demo with Docker (`frontend`, `backend`, `neo4j`)
 
-## Competition Demo Quickstart
+## Judge Setup
 
 ### 1) Prerequisites
 
@@ -79,25 +79,4 @@ Use one of these approaches:
 - Wallet clustering has a fallback approximation when GDS projection config mismatches occur.
 - This is a prototype focused on explainability and architecture, not production-grade data completeness.
 
-## Public Release Checklist
-
-Before making this repo public:
-
-- [ ] Rotate all API keys used during development
-- [ ] Ensure `.env` is not committed
-- [ ] Keep only placeholders in `.env.example`
-- [ ] Verify no secrets in commit history, logs, screenshots, or transcripts
-- [ ] Confirm demo runs from clean clone with only documented steps
-- [ ] Include a short architecture diagram (optional but recommended)
-- [ ] Include judges-friendly demo script (2-5 minutes)
-
-## Suggested Submission Positioning
-
-Frame this as:
-
-- a transparent risk intelligence prototype
-- graph-first structural analysis for token ecosystems
-- explainable AI layer grounded in computed graph features
-
-This makes the project’s value clear even if some external API sources require paid tiers or endpoint updates.
 
